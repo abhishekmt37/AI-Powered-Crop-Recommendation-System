@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =====================================================
+         BASIC PAGE SETTINGS
+    ====================================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+        AI Farm Lab | Crop Intelligence
+    </title>
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+
+    <!-- =====================================================
+         ICON LIBRARY
+    ====================================================== -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <!-- =====================================================
+         CUSTOM CSS
+    ====================================================== -->
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         BACKGROUND DECORATIONS
+    ====================================================== -->
+
+    <div class="background-orb orb-one"></div>
+
+    <div class="background-orb orb-two"></div>
+
+    <div class="background-grid"></div>
+
+
+    <!-- =====================================================
+         MAIN APPLICATION
+    ====================================================== -->
+
+    <main class="app-container">
+
+
+        <!-- =================================================
+             NAVIGATION BAR
+        ================================================== -->
+
+        <nav class="navbar">
+
+
+            <div class="brand">
+
+
+                <div class="brand-icon">
+
+                    <i class="fa-solid fa-seedling"></i>
+
+                </div>
+
+
+                <div class="brand-text">
+
+                    <span class="brand-name">
+                        AI FARM LAB
+                    </span>
+
+                    <span class="brand-subtitle">
+                        CROP INTELLIGENCE SYSTEM
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="system-status">
+
+                <span class="status-dot"></span>
+
+                <span>
+                    AI SYSTEM ONLINE
+                </span>
+
+            </div>
+
+        </nav>
+
+
+        <!-- =================================================
+             HERO SECTION
+        ================================================== -->
+
+        <section class="hero-section">
+
+
+            <div class="hero-content">
+
+
+                <div class="hero-label">
+
+                    <span class="pulse-icon"></span>
+
+                    MACHINE LEARNING • AGRICULTURE • INTELLIGENCE
+
+                </div>
+
+
+                <h1>
+
+                    Let AI discover
+
+                    <span>
+                        your perfect crop.
+                    </span>
+
+                </h1>
+
+
+                <p>
+
+                    Enter your soil and environmental conditions.
+                    Our machine learning engine will analyze the data
+                    and recommend the crop most suitable for your land.
+
+                </p>
+
+
+            </div>
+
+
+            <div class="hero-visual">
+
+
+                <div class="planet">
+
+                    <div class="planet-core">
+
+                        🌱
+
+                    </div>
+
+                </div>
+
+
+                <div class="orbit orbit-one">
+
+                    <span>🌾</span>
+
+                </div>
+
+
+                <div class="orbit orbit-two">
+
+                    <span>☁️</span>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             STATISTICS BAR
+        ================================================== -->
+
+        <section class="stats-bar">
+
+
+            <div class="stat-item">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-brain"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        ML ENGINE
+                    </strong>
+
+                    <small>
+                        Random Forest
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-item">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        3,000+
+                    </strong>
+
+                    <small>
+                        Training Samples
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-item">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-leaf"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        15
+                    </strong>
+
+                    <small>
+                        Crop Classes
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-item">
+
+
+                <div class="stat-icon">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        REAL-TIME
+                    </strong>
+
+                    <small>
+                        AI Analysis
+                    </small>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+        <!-- =================================================
+             MAIN PREDICTION CARD
+        ================================================== -->
+
+        <section class="prediction-card">
+
+
+            <!-- CARD HEADER -->
+
+            <div class="card-header">
+
+
+                <div>
+
+
+                    <div class="section-number">
+                        01 / INPUT DATA
+                    </div>
+
+
+                    <h2>
+                        Tell us about your land
+                    </h2>
+
+
+                    <p>
+                        Feed the AI with your soil and climate conditions.
+                    </p>
+
+                </div>
+
+
+                <div class="data-icon">
+
+                    <i class="fa-solid fa-sliders"></i>
+
+                </div>
+
+            </div>
+
+
+            <!-- =================================================
+                 PREDICTION FORM
+            ================================================== -->
+
+            <form action="/predict"
+                  method="POST"
+                  class="prediction-form">
+
+
+                <!-- =================================================
+                     ROW 1
+                ================================================== -->
+
+                <div class="input-row">
+
+
+                    <!-- NITROGEN -->
+
+                    <div class="input-group">
+
+
+                        <label for="nitrogen">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-flask"></i>
+
+                                NITROGEN
+
+                            </span>
+
+
+                            <span class="unit">
+                                mg/kg
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="nitrogen"
+                               name="nitrogen"
+                               min="0"
+                               max="140"
+                               step="0.01"
+                               placeholder="90"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 140
+                        </small>
+
+                    </div>
+
+
+                    <!-- PHOSPHORUS -->
+
+                    <div class="input-group">
+
+
+                        <label for="phosphorus">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-atom"></i>
+
+                                PHOSPHORUS
+
+                            </span>
+
+
+                            <span class="unit">
+                                mg/kg
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="phosphorus"
+                               name="phosphorus"
+                               min="0"
+                               max="145"
+                               step="0.01"
+                               placeholder="42"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 145
+                        </small>
+
+                    </div>
+
+
+                    <!-- POTASSIUM -->
+
+                    <div class="input-group">
+
+
+                        <label for="potassium">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-cube"></i>
+
+                                POTASSIUM
+
+                            </span>
+
+
+                            <span class="unit">
+                                mg/kg
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="potassium"
+                               name="potassium"
+                               min="0"
+                               max="205"
+                               step="0.01"
+                               placeholder="43"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 205
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     ROW 2
+                ================================================== -->
+
+                <div class="input-row">
+
+
+                    <!-- TEMPERATURE -->
+
+                    <div class="input-group">
+
+
+                        <label for="temperature">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-temperature-half"></i>
+
+                                TEMPERATURE
+
+                            </span>
+
+
+                            <span class="unit">
+                                °C
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="temperature"
+                               name="temperature"
+                               min="0"
+                               max="50"
+                               step="0.01"
+                               placeholder="25"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 50°C
+                        </small>
+
+                    </div>
+
+
+                    <!-- HUMIDITY -->
+
+                    <div class="input-group">
+
+
+                        <label for="humidity">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-droplet"></i>
+
+                                HUMIDITY
+
+                            </span>
+
+
+                            <span class="unit">
+                                %
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="humidity"
+                               name="humidity"
+                               min="0"
+                               max="100"
+                               step="0.01"
+                               placeholder="80"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 100%
+                        </small>
+
+                    </div>
+
+
+                    <!-- SOIL PH -->
+
+                    <div class="input-group">
+
+
+                        <label for="ph">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-vial"></i>
+
+                                SOIL pH
+
+                            </span>
+
+
+                            <span class="unit">
+                                pH
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="ph"
+                               name="ph"
+                               min="0"
+                               max="14"
+                               step="0.01"
+                               placeholder="6.5"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 14
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     ROW 3
+                ================================================== -->
+
+                <div class="input-row">
+
+
+                    <!-- RAINFALL -->
+
+                    <div class="input-group">
+
+
+                        <label for="rainfall">
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-cloud-rain"></i>
+
+                                RAINFALL
+
+                            </span>
+
+
+                            <span class="unit">
+                                mm
+                            </span>
+
+                        </label>
+
+
+                        <input type="number"
+                               id="rainfall"
+                               name="rainfall"
+                               min="0"
+                               max="500"
+                               step="0.01"
+                               placeholder="200"
+                               required>
+
+
+                        <small>
+                            Recommended range: 0 – 500mm
+                        </small>
+
+                    </div>
+
+
+                    <!-- QUICK PRESET -->
+
+                    <div class="input-group preset-group">
+
+
+                        <label>
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                                QUICK PRESET
+
+                            </span>
+
+                        </label>
+
+
+                        <select id="preset"
+                                onchange="loadPreset(this.value)">
+
+
+                            <option value="">
+                                Choose an environment
+                            </option>
+
+
+                            <option value="rice">
+                                🌾 Rice Field
+                            </option>
+
+
+                            <option value="wheat">
+                                🌾 Wheat Field
+                            </option>
+
+
+                            <option value="maize">
+                                🌽 Maize Farm
+                            </option>
+
+
+                            <option value="cotton">
+                                ☁️ Cotton Field
+                            </option>
+
+
+                            <option value="dry">
+                                🌵 Dry Land
+                            </option>
+
+                        </select>
+
+
+                        <small>
+                            Auto-fill sample values
+                        </small>
+
+                    </div>
+
+
+                    <!-- AI STATUS -->
+
+                    <div class="input-group ai-status-group">
+
+
+                        <label>
+
+                            <span class="input-label">
+
+                                <i class="fa-solid fa-microchip"></i>
+
+                                AI STATUS
+
+                            </span>
+
+                        </label>
+
+
+                        <div class="ai-ready">
+
+                            <span class="ready-dot"></span>
+
+                            READY TO ANALYZE
+
+                        </div>
+
+
+                        <small>
+                            Model loaded and waiting
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =================================================
+                     SUBMIT BUTTON
+                ================================================== -->
+
+                <div class="form-footer">
+
+
+                    <div class="privacy-note">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        Your data is processed locally by the AI model.
+
+                    </div>
+
+
+                    <button type="submit"
+                            class="predict-button">
+
+
+                        <span>
+                            ANALYZE MY LAND
+                        </span>
+
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <!-- =================================================
+             HOW IT WORKS
+        ================================================== -->
+
+        <section class="how-section">
+
+
+            <div class="section-heading">
+
+                <span>
+                    THE AI PROCESS
+                </span>
+
+                <h2>
+                    From soil data to smart decisions.
+                </h2>
+
+            </div>
+
+
+            <div class="process-grid">
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        01
+                    </div>
+
+
+                    <i class="fa-solid fa-microscope"></i>
+
+
+                    <h3>
+                        Analyze
+                    </h3>
+
+
+                    <p>
+                        Your soil and environmental data
+                        becomes machine-readable intelligence.
+                    </p>
+
+                </div>
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        02
+                    </div>
+
+
+                    <i class="fa-solid fa-brain"></i>
+
+
+                    <h3>
+                        Think
+                    </h3>
+
+
+                    <p>
+                        Our trained machine learning model
+                        compares your conditions with thousands
+                        of agricultural patterns.
+                    </p>
+
+                </div>
+
+
+                <div class="process-card">
+
+
+                    <div class="process-number">
+                        03
+                    </div>
+
+
+                    <i class="fa-solid fa-seedling"></i>
+
+
+                    <h3>
+                        Recommend
+                    </h3>
+
+
+                    <p>
+                        Receive the crop recommendation
+                        best suited to your land conditions.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="footer">
+
+
+            <div>
+
+                <i class="fa-solid fa-seedling"></i>
+
+                AI FARM LAB
+
+            </div>
+
+
+            <span>
+
+                Built with Python • Flask • Machine Learning
+
+            </span>
+
+        </footer>
+
+
+    </main>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+
+        function loadPreset(preset) {
+
+
+            if (preset === "rice") {
+
+
+                document.getElementById("nitrogen").value = 90;
+
+                document.getElementById("phosphorus").value = 42;
+
+                document.getElementById("potassium").value = 43;
+
+                document.getElementById("temperature").value = 25;
+
+                document.getElementById("humidity").value = 82;
+
+                document.getElementById("ph").value = 6.5;
+
+                document.getElementById("rainfall").value = 220;
+
+            }
+
+
+            if (preset === "wheat") {
+
+
+                document.getElementById("nitrogen").value = 80;
+
+                document.getElementById("phosphorus").value = 45;
+
+                document.getElementById("potassium").value = 35;
+
+                document.getElementById("temperature").value = 18;
+
+                document.getElementById("humidity").value = 55;
+
+                document.getElementById("ph").value = 6.8;
+
+                document.getElementById("rainfall").value = 80;
+
+            }
+
+
+            if (preset === "maize") {
+
+
+                document.getElementById("nitrogen").value = 75;
+
+                document.getElementById("phosphorus").value = 40;
+
+                document.getElementById("potassium").value = 35;
+
+                document.getElementById("temperature").value = 27;
+
+                document.getElementById("humidity").value = 65;
+
+                document.getElementById("ph").value = 6.5;
+
+                document.getElementById("rainfall").value = 120;
+
+            }
+
+
+            if (preset === "cotton") {
+
+
+                document.getElementById("nitrogen").value = 90;
+
+                document.getElementById("phosphorus").value = 35;
+
+                document.getElementById("potassium").value = 50;
+
+                document.getElementById("temperature").value = 30;
+
+                document.getElementById("humidity").value = 60;
+
+                document.getElementById("ph").value = 7;
+
+                document.getElementById("rainfall").value = 100;
+
+            }
+
+
+            if (preset === "dry") {
+
+
+                document.getElementById("nitrogen").value = 30;
+
+                document.getElementById("phosphorus").value = 20;
+
+                document.getElementById("potassium").value = 25;
+
+                document.getElementById("temperature").value = 35;
+
+                document.getElementById("humidity").value = 35;
+
+                document.getElementById("ph").value = 7.5;
+
+                document.getElementById("rainfall").value = 40;
+
+            }
+
+        }
+
+
+    </script>
+
+
+</body>
+
+</html>
